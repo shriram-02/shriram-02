@@ -13,11 +13,11 @@ Cᴏᴍᴘᴜᴛᴇʀ Eɴɢɪɴᴇᴇʀɪɴɢ ꜱᴛᴜᴅᴇɴᴛ ꜰᴏᴄᴜ�
 </p>
 
 <ul>
-  <li>🌱 Currently learning MERN Stack, AI, and Systems Programming</li>
-  <li>👯 Open to collaborate on Web Development and Open-Source projects</li>
-  <li>🤝 Interested in research-driven AI work</li>
+  <li>🌱 𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗠𝗘𝗥𝗡 𝗦𝘁𝗮𝗰𝗸, 𝗔𝗜, 𝗮𝗻𝗱 𝗦𝘆𝘀𝘁𝗲𝗺𝘀 𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴</li>
+  <li>👯𝗢𝗽𝗲𝗻 𝘁𝗼 𝗰𝗼𝗹𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗲 𝗼𝗻 𝗪𝗲𝗯 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗢𝗽𝗲𝗻-𝗦𝗼𝘂𝗿𝗰𝗲 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀</li>
+  <li>🤝𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝗲𝗱 𝗶𝗻 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵-𝗱𝗿𝗶𝘃𝗲𝗻 𝗔𝗜 𝘄𝗼𝗿𝗸</li>
   <li>
-    📫 Reach Me at 
+    📫𝗥𝗲𝗮𝗰𝗵 𝗠𝗲 𝗮𝘁
     <a href="mailto:lahaneshriram2@gmail.com">
       <b>lahaneshriram2@gmail.com</b>
     </a>
